@@ -1,0 +1,46 @@
+{
+  "description": "Golden Q/A set for evaluation metrics (Section 12)",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "q001",
+      "question": "What compliance policies apply to data storage?",
+      "expected_sources": [],
+      "expected_answer_contains": ["policy", "storage", "data"],
+      "expected_entities": ["Policy", "Database"],
+      "notes": "Update expected_sources after ingesting test documents"
+    },
+    {
+      "id": "q002",
+      "question": "Which servers store employee data?",
+      "expected_sources": [],
+      "expected_answer_contains": ["server", "employee"],
+      "expected_entities": ["Server", "Employee"],
+      "notes": "Requires ingested compliance documents with server/employee entities"
+    },
+    {
+      "id": "q003",
+      "question": "What encryption standards are used for databases?",
+      "expected_sources": [],
+      "expected_answer_contains": ["encrypt", "database"],
+      "expected_entities": ["Database", "Technology"],
+      "notes": "Tests relationship extraction: encrypted_by"
+    },
+    {
+      "id": "q004",
+      "question": "Who approved the data retention policy?",
+      "expected_sources": [],
+      "expected_answer_contains": ["approved", "policy"],
+      "expected_entities": ["Policy", "Employee"],
+      "notes": "Tests approved_by relationship"
+    },
+    {
+      "id": "q005",
+      "question": "What regulations govern cross-border data transfers?",
+      "expected_sources": [],
+      "expected_answer_contains": ["regulat", "country"],
+      "expected_entities": ["Country", "Policy"],
+      "notes": "Tests regulated_by relationship"
+    }
+  ]
+}
